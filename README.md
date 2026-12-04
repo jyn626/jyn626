@@ -15,11 +15,12 @@ alt="68747470733a2f2f63646e2e6a7364656c6976722e6e65742f67682f616c6f6e65696e74686
 <div align="center">
   
   <img  align="center" width="500" src="./profile-3d-contrib/profile-night-rainbow.svg"/>
+  
   <br/>
   <br/>
   <br/>
 
-  <img width="200" alt="240906093-9be4d344-6782-461a-b5a6-32a07bf7b34e" src="https://github.com/user-attachments/assets/acc0e01f-bba0-46a9-ae78-01cf86c2237f" />
+  <img width="366" alt="240906093-9be4d344-6782-461a-b5a6-32a07bf7b34e" src="https://github.com/user-attachments/assets/acc0e01f-bba0-46a9-ae78-01cf86c2237f" />
    
   <p style="text-size:22px; align="center"><b>@jyn626</b></p>
   
